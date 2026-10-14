@@ -1,8 +1,8 @@
 | Projects | What it does |
 | --- | --- |
 | 🚧 **[Firstcut](https://github.com/Kathir-D/Firstcut)** | Burst-aware RAW photo culler for macOS. Pick keepers from the keyboard without waiting on previews not loading. |
-| 🚧 **[Trak](https://github.com/Kathir-D/Trak)** | A more intuitive and better looking tui for Spotify that is built to work with [Sonar](https://github.com/Kathir-D/Sonar) and [headless-spotify](https://github.com/Kathir-D/headless-spotify). |
-| 🚧 **[Stockroom](https://github.com/Kathir-D/Stockroom)** | Barcode equipment checkout for school media departments. One PC, no internet required. |
+| **[Trak](https://github.com/Kathir-D/Trak)** | A more intuitive and better looking tui for Spotify that is built to work with [Sonar](https://github.com/Kathir-D/Sonar) and [headless-spotify](https://github.com/Kathir-D/headless-spotify). |
+| **[Stockroom](https://github.com/Kathir-D/Stockroom)** | Barcode equipment checkout for school media departments. One PC, no internet required. |
 | **[Sonar](https://github.com/Kathir-D/Sonar)** | Spotify in the macOS menu bar. Pauses your music when another app makes sound. |
 | **[headless-spotify](https://github.com/Kathir-D/headless-spotify)** | Hides Spotify from the Dock and Cmd-Tab. Made to pair with [Sonar](https://github.com/Kathir-D/Sonar) and [headless-spotify](https://github.com/Kathir-D/headless-spotify). |
 
